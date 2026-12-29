@@ -1,15 +1,15 @@
 # Cloud Labs
 
-Hands-on cloud infrastructure labs focused on building practical cloud administration and architecture skills across AWS and Microsoft Azure.
+Work in progress.
 
-This repository is currently in progress and will include labs where I deploy, configure, secure, verify, and troubleshoot cloud infrastructure.
+This repository will contain hands-on cloud infrastructure labs focused on developing practical cloud administration and architecture skills across AWS and Microsoft Azure.
 
-## Repository Structure
+## Planned Repository Structure
 
 | **Section** | **Focus** |
 |---|---|
 | **01 — Identity & Governance** | IAM, Microsoft Entra ID, roles, policies, and access controls |
-| **02 — Virtual Networking** | VPCs, virtual networks, subnets, routing, and network connectivity |
+| **02 — Virtual Networking** | VPCs, virtual networks, subnets, routing, and connectivity |
 | **03 — Compute** | Virtual machines, serverless computing, and application hosting |
 | **04 — Storage & Databases** | Object storage, block storage, file storage, and managed databases |
 | **05 — Security** | Network security, encryption, key management, and resource protection |
@@ -20,15 +20,13 @@ This repository is currently in progress and will include labs where I deploy, c
 
 ## Lab Approach
 
-Labs generally include:
+Labs will generally include:
 
 - Infrastructure design
 - Deployment and configuration
 - Verification
 - Troubleshooting when useful
 - Key takeaways
-
-The goal is to show what I deployed, how I configured it, how I verified it, and how I resolved problems when something failed.
 
 ## Environment
 
